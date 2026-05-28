@@ -1,0 +1,94 @@
+#fondo{
+
+     background-image: url(../IMG/Cartel\ Mapa\ Estelar\ Romántico\ Minimalista\ Azul\ Blanco\ .jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center; 
+} 
+
+#fondoprincipal{
+    background-image: url(../IMG/principal.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center; 
+}
+
+#fondonosotros{
+    background-image: url(../IMG/nosotros\ menu.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center; 
+}
+
+#fondoinfo{
+    background-image: url(../IMG/menu\ info.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center; 
+}
+
+@font-face {
+    font-family: 'Titulo';
+   src: url(../FONTS/fonnts.com-Roca_Two_Bold.ttf) format('truetype');
+   font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Subtitulo';
+   src: url(../FONTS/fonnts.com-Roca_Two_Thin.ttf) format('truetype');
+   font-weight: normal;
+    font-style: normal;
+}
+
+.titulo{
+    
+    font-family: "Titulo", sans-serif;
+    font-size: 80px;
+}
+
+.subtitulo{
+    font-family: "Subtitulo", sans-serif;
+    font-size: 40px;
+}
+
+.mision{
+    
+    font-family: "Titulo", sans-serif;
+    font-size: 30px;
+}
+
+.texto{
+    font-family: "Subtitulo", sans-serif;
+    font-size: 20px;
+}
+
+.comida{
+    
+    font-family: "Titulo", sans-serif;
+    font-size: 40px;
+
+}
+
+.menu{
+    font-family: "Titulo", sans-serif;
+    font-size: 25px;
+}
+
+.footer{
+    font-family: "Subtitulo", sans-serif;
+    font-size: 20px;
+}
+
+.header{
+    font-family: "Subtitulo", sans-serif;
+    font-size: 17px;
+}
+
+.ubi{
+    font-family: "Titulo", sans-serif;
+    font-size: 17px;
+}
+
+
+
